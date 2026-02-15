@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <style>
+
+body {
+  background-color: #696969;
+  display: flex;
+  justify-content: center;
+  align-item: center;
+  height: 100vh;
+  
+}
+  
+h2 {
+  text-align: center;
+  color: #00FFFF; 
+  text-shadow: 1px 1px 2px black, 0 0 25px blue, 0 0 5px darkblue;
+  font-family: fantasy;
+  font-size: 30px;
+  padding: 20px;
+} 
+
+p {
+  color: black;
+  text-align: center;
+  text-shadow: 1px 0 black;
+
+}
+  
+ .test {
+      background-color: gold;
+      text-align: center;
+      color: #000000;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 9px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+   
+}
+  
+.div {
+  background-color: none;
+  width: 100%;
+  height: 525px;
+  border: 2px solid #A9A9A9;
+  border-radius: 20px;
+  padding: 10px 10px;
+}
+
+a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+a:hover {
+    background-color: #0056b3;
+}
+  
+input[type="password"] {
+  border: 1px solid #1E90FF;
+  border-radius: 5px;
+  background-color: #808080;
+  outline: 1px solid #1E90FF;
+  width: 280px;
+  height: 32px;  
+}
+  
+input[type="email"] {
+  border: 1px solid #1E90FF;
+  border-radius: 5px;
+  background-color: #808080;
+  outline: 1px solid #1E90FF;
+  width: 280px;
+  height: 32px;
+}
+
+input::placeholder {
+  color: #ffffff;
+  font-size: 17px;
+  text-align: left;
+}
+  
+  </style>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title >test</title>
+</head>
+<body>
+  
+  
+
+  
+<form><div class="div">
+  <h2>Créer un compte</h2>
+  <label for="email">NOM D'UTILISATEUR</label><br>
+  <input type="email" id="email" name="email" placeholder="Choisissez votre nom d'utilisateur"><br><br>
+  
+  <label for="password">MOT DE PASSE</label><br>
+  <input type="password" id="pwd1" name="pwd1" placeholder="Créez votre mot de passe"><br><br>
+  
+  <label for="password">CONFIRMER VOTRE MOT DE PASSE</label><br>
+  <input type="password" id="pwd2" name="pwd2" placeholder="Confirmez votre mot de passe"><br><br>
+  
+  <p>Avez-vous déja un compte ? <a href="test.html">Se connecter</a></p>
+   <a> S'INSCRIRE</a>
+</form>
+</div>
+
+</body>
+</html>
